@@ -63,6 +63,12 @@ Then open `http://localhost:8765` on the phone.
 | Calendar | Today's events (stub) |
 | Notes | Auto-save text notes |
 | Claude Code | Token usage bar |
+| News | Regina, Saskatchewan, Canada, and world headlines |
+| Spotify | Now playing with controls (macOS, requires Spotify open) |
+| Pomodoro | Focus/break timer with SVG ring and notifications |
+| Countdown | Multiple named countdowns with live D/H/M/S display |
+| Health | Water intake, eye rest, stretch reminders + Apple Health steps |
+| Jarvis | AI voice assistant — click to talk, powered by Groq (requires `GROQ_API_KEY`) |
 
 ## Environment Variables
 
@@ -72,3 +78,4 @@ Then open `http://localhost:8765` on the phone.
 | `HOMEBOX_PORT` | `8765` |
 | `HOMEBOX_POLL_INTERVAL` | `1.0` |
 | `HOMEBOX_WIFI_PORT` | `8766` |
+| `GROQ_API_KEY` | _(required for Jarvis AI responses)_ |
