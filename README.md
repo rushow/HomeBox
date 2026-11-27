@@ -1,6 +1,8 @@
 # HomeBox
 
-A PhoneBox-inspired live system dashboard and control deck — Python FastAPI agent + React panel.
+A vibe coded project of Moman Khan. Its development is still in progress.
+
+A live system dashboard and control deck — Python FastAPI agent + React panel.
 
 ## Quick Start
 
